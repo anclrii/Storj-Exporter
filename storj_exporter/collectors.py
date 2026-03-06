@@ -48,7 +48,7 @@ class NodeCollector(StorjCollector):
                 metric_name='storj_total_diskspace',
                 documentation='Storj total diskspace metrics',
                 data_dict=_diskSpace,
-                data_keys=['used', 'available', 'trash']
+                data_keys=['used', 'available', 'allocated', 'trash']
             ),
             GaugeMetricTemplate(
                 metric_name='storj_total_bandwidth',
